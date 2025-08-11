@@ -1,0 +1,11 @@
+langchain
+langchain-astradb
+langchain-huggingface
+langchain-community>=0.3.25
+langchain-openai>=0.3.25
+datasets
+pypdf
+python-dotenv
+pandas
+flask
+prometheus_client
